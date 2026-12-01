@@ -1,0 +1,161 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.player {
+    width: 350px;
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 20px;
+    color: white;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+.album {
+    width: 200px;
+    height: 200px;
+    margin: auto;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #f59e0b, #ef4444);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 75px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.3);
+}
+
+.song-info {
+    margin: 22px 0;
+}
+
+.song-info h3 {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.song-info p {
+    color: #94a3b8;
+}
+
+.progress-container {
+    margin: 20px 0;
+}
+
+#progress {
+    width: 100%;
+    cursor: pointer;
+    accent-color: #f59e0b;
+}
+
+.time {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #cbd5e1;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    border-radius: 50%;
+    background: #334155;
+    color: white;
+    width: 45px;
+    height: 45px;
+    font-size: 18px;
+}
+
+button:hover {
+    background: #475569;
+}
+
+#playBtn {
+    background: #f59e0b;
+    color: black;
+    width: 60px;
+    height: 60px;
+    font-size: 25px;
+}
+
+.volume {
+    margin: 15px 0;
+}
+
+.volume input {
+    width: 65%;
+    accent-color: #f59e0b;
+}
+
+.playlist {
+    margin-top: 20px;
+    text-align: left;
+}
+
+.playlist h3 {
+    margin-bottom: 10px;
+}
+
+#songList {
+    list-style: none;
+    max-height: 120px;
+    overflow-y: auto;
+}
+
+#songList li {
+    padding: 10px;
+    background: #334155;
+    margin: 5px 0;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+#songList li:hover,
+#songList li.active {
+    background: #f59e0b;
+    color: black;
+}
+
+.extra {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+.upload {
+    margin-top: 15px;
+}
+
+.upload input {
+    width: 100%;
+    font-size: 12px;
+    color: white;
+}
